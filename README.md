@@ -74,8 +74,8 @@ I'm a passionate Flutter developer who enjoys building beautiful, responsive, an
 
 ## 📫 Connect With Me
 
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: https://linkedin.com/in/your-linkedin
+- 📧 Email: henryantony776@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/henry-antony-a60b6b367/
 - 🌐 Portfolio: Coming Soon
 
 ---
