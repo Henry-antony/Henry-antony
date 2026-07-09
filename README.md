@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hi 👋, I'm Henry Antony
 
-<!--
-**Henry-antony/Henry-antony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Flutter Developer | Dart | Firebase
 
-Here are some ideas to get you started:
+I'm a passionate Flutter developer who enjoys building beautiful, responsive, and scalable mobile applications. I love learning new technologies and creating apps that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 📱 Flutter Mobile App Developer
+- 🔥 Experienced with Firebase
+- 🌐 REST API Integration
+- 💾 SQLite & Local Storage
+- 🎯 Interested in Clean Architecture
+- 🌱 Currently improving Flutter & Backend skills
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+- Dart
+- Java
+- SQL
+
+### Mobile Development
+- Flutter
+
+### Backend & Database
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+- SQLite
+- REST APIs
+
+### State Management
+- Provider
+- Riverpod
+
+### Tools
+- Git
+- GitHub
+- Android Studio
+- VS Code
+- Postman
+
+---
+
+## 📂 Featured Projects
+
+### 🔐 Flutter Firebase Authentication
+- Login
+- Registration
+- Forgot Password
+- Email Verification
+
+### 🌦️ Weather App
+- REST API
+- Live Weather
+- Search City
+
+### 💰 Expense Tracker
+- Add/Edit/Delete Expenses
+- Charts
+- Local Storage
+
+### 🛒 E-Commerce App
+- Product Listing
+- Cart
+- Firebase Backend
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: your-email@example.com
+- 💼 LinkedIn: https://linkedin.com/in/your-linkedin
+- 🌐 Portfolio: Coming Soon
+
+---
+
+⭐ Thanks for visiting my profile!
